@@ -1,0 +1,17 @@
+numpy
+scipy
+pandas
+opencv-python
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+flask
+flask-socketio
+eventlet
+pyserial
+openpyxl
+
+# Note: On NVIDIA Jetson Nano, install TensorRT via NVIDIA JetPack SDK
+# rather than pip. For optional ONNX Runtime deployment on ARM64/desktop,
+# install `onnxruntime` separately.

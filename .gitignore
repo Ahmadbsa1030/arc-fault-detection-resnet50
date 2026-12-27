@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large model weights & TensorRT engines (hosted on GitHub Releases v1.0.0)
+*.h5
+*.keras
+*.onnx
+*.engine
+*.trt
+*.pb
+*.tflite
+
+# Datasets & raw DAQ captures
+data/raw/
+data/processed/
+*.tdms
+*.tdms_index
+*.TDM
+*.tdx
+*.xlsx
+*.xls
+*.npy
+*.npz
+*.csv
+
+# Archives & heavy CAD exports
+*.rar
+*.zip
+*.7z
+*.step
+*.stp
+
+# Runtime logs & outputs
+logs/
+*.log
+debug_*.png
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
